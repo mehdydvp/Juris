@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "civil-responsabilite-dommages",
+    "title": {
+      "fr": "Responsabilité civile — dommages",
+      "ar": "المسؤولية المدنية — الأضرار"
+    },
+    "article": {
+      "fr": "Celui qui cause un dommage à autrui, par faute ou négligence, peut être tenu à réparation.",
+      "ar": "من يتسبب في ضرر للغير بسبب خطأ أو تقصير قد يلتزم بالتعويض."
+    },
+    "peine": {
+      "fr": "Dommages-intérêts (mesure civile).",
+      "ar": "تعويضات مالية (إجراء مدني)."
+    },
+    "joRef": "JO n°28 du 15/07/1990",
+    "keywords": {
+      "fr": ["responsabilité civile", "dommages", "faute", "réparation", "contrat"],
+      "ar": ["مسؤولية مدنية", "أضرار", "خطأ", "تعويض", "عقد"]
+    }
+  },
+  {
+    "slug": "civil-contrat-obligations",
+    "title": {
+      "fr": "Contrats — obligations",
+      "ar": "العقود — الالتزامات"
+    },
+    "article": {
+      "fr": "Les obligations contractuelles doivent être exécutées de bonne foi selon les clauses convenues.",
+      "ar": "يجب تنفيذ الالتزامات التعاقدية بحسن نية وفقاً لما اتُّفق عليه."
+    },
+    "peine": {
+      "fr": "Exécution forcée et/ou réparation selon le manquement.",
+      "ar": "تنفيذ جبري و/أو تعويض حسب الإخلال."
+    },
+    "joRef": "JO n°28 du 15/07/1990",
+    "keywords": {
+      "fr": ["contrat", "obligation", "inexécution", "réparation"],
+      "ar": ["عقد", "التزام", "إخلال", "تعويض"]
+    }
+  }
+]
+

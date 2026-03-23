@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "famille-divorce-jo-12-2005",
+    "title": {
+      "fr": "Divorce (Procédures et conditions)",
+      "ar": "الطلاق (الإجراءات والشروط)"
+    },
+    "article": {
+      "fr": "Le divorce peut être prononcé par décision judiciaire, selon les conditions prévues par la loi.",
+      "ar": "يقع الطلاق بحكم قضائي وفقاً للشروط المنصوص عليها في القانون."
+    },
+    "peine": {
+      "fr": "Procédure civile : pas de peine pénale (effets juridiques civils).",
+      "ar": "إجراءات مدنية: لا عقوبة جنائية (آثار قانونية مدنية)."
+    },
+    "joRef": "JO n°12 du 27/02/2005",
+    "keywords": {
+      "fr": ["divorce", "famille", "époux", "mariage", "procédure"],
+      "ar": ["الطلاق", "أسرة", "زوج", "زواج", "إجراء"]
+    }
+  },
+  {
+    "slug": "famille-garde-enfants-jo-12-2005",
+    "title": {
+      "fr": "Garde des enfants (Intérêt supérieur)",
+      "ar": "حضانة الأطفال (مصلحة الطفل)"
+    },
+    "article": {
+      "fr": "La garde est appréciée dans l'intérêt de l'enfant, en tenant compte de divers critères établis par la loi.",
+      "ar": "تُقدَّر الحضانة بما يحقق مصلحة الطفل، مع مراعاة معايير يحددها القانون."
+    },
+    "peine": {
+      "fr": "Mesure civile (organisation de la garde et des obligations).",
+      "ar": "إجراء مدني (تنظيم الحضانة والالتزامات)."
+    },
+    "joRef": "JO n°12 du 27/02/2005",
+    "keywords": {
+      "fr": ["garde", "enfant", "famille", "jugement", "divorce"],
+      "ar": ["حضانة", "طفل", "أسرة", "حكم", "طلاق"]
+    }
+  }
+]
+

@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "procedures-delai-recours",
+    "title": {
+      "fr": "Délais de recours — principe",
+      "ar": "آجال الطعن — مبدأ"
+    },
+    "article": {
+      "fr": "Les délais pour exercer un recours à compter de la notification sont ceux prévus par le texte applicable.",
+      "ar": "تحدد آجال ممارسة الطعن ابتداءً من تاريخ التبليغ وفقاً لما ينص عليه النص المعمول به."
+    },
+    "peine": {
+      "fr": "Déchéance possible en cas de dépassement (procédure).",
+      "ar": "قد يقع سقوط الحق عند تجاوز الأجل (إجراء)."
+    },
+    "joRef": "JO n°12 du 27/02/2005",
+    "keywords": {
+      "fr": ["procédure", "délai", "recours", "notification", "tribunal"],
+      "ar": ["إجراء", "أجل", "طعن", "تبليغ", "محكمة"]
+    }
+  },
+  {
+    "slug": "procedures-mise-en-demeure",
+    "title": {
+      "fr": "Mise en demeure — utile avant action",
+      "ar": "إنذار/مُطالبة قبل الدعوى"
+    },
+    "article": {
+      "fr": "La mise en demeure permet de rappeler au débiteur ses obligations et de fixer un cadre avant la procédure.",
+      "ar": "يساعد الإنذار على تذكير المدين بالتزاماته ووضع إطار قبل اللجوء إلى الإجراءات."
+    },
+    "peine": {
+      "fr": "Aucun effet pénal ; cadre procédural et civil.",
+      "ar": "لا أثر جنائي؛ إطار مدني/إجرائي."
+    },
+    "joRef": "JO n°12 du 27/02/2005",
+    "keywords": {
+      "fr": ["mise en demeure", "procédure", "obligations", "défaut", "courrier"],
+      "ar": ["إنذار", "إجراء", "التزامات", "تقصير", "مراسلة"]
+    }
+  }
+]
+

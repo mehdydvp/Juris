@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "penal-travail-force-264",
+    "title": {
+      "fr": "Travail forcé (Article 264)",
+      "ar": "السخرة (المادة 264)"
+    },
+    "article": {
+      "fr": "Quiconque contraint une personne à accomplir un travail sans son consentement est puni conformément aux dispositions applicables.",
+      "ar": "كل من أجبر شخصاً على القيام بعمل دون موافقته يعاقب وفقاً للأحكام النافذة."
+    },
+    "peine": {
+      "fr": "Cinq (5) à dix (10) ans d'emprisonnement.",
+      "ar": "السجن من خمس (5) إلى عشر (10) سنوات."
+    },
+    "joRef": "JO n°66 du 22/12/2022",
+    "keywords": {
+      "fr": ["travail forcé", "pénal", "travail", "consentement"],
+      "ar": ["السخرة", "قانون جنائي", "عمل", "موافقة"]
+    }
+  },
+  {
+    "slug": "penal-vol-recel-316",
+    "title": {
+      "fr": "Vol et recel (Articles 316 et suiv.)",
+      "ar": "السرقة وإخفاء المسروقات (المواد 316 وما يليها)"
+    },
+    "article": {
+      "fr": "Le vol constitue la soustraction frauduleuse de la chose d'autrui. Le recel vise la détention ou la dissimulation du produit du vol.",
+      "ar": "تعد السرقة أخذ مال الغير خلسة. ويُقصد بإخفاء المسروقات حيازة الشيء المتحصل عليه من السرقة أو إخفاؤه."
+    },
+    "peine": {
+      "fr": "Peine variable selon la gravité, les circonstances et la qualification retenue.",
+      "ar": "العقوبة تتحدد حسب الجسامة والظروف والتكييف المعتمد."
+    },
+    "joRef": "JO n°66 du 22/12/2022",
+    "keywords": {
+      "fr": ["vol", "recel", "amende", "victime", "pénal"],
+      "ar": ["السرقة", "إخفاء", "غرامة", "ضحية", "قانون جنائي"]
+    }
+  }
+]
+

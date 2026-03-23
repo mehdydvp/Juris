@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "travail-licenciement-abusif",
+    "title": {
+      "fr": "Licenciement abusif — protection",
+      "ar": "فصل تعسفي — حماية"
+    },
+    "article": {
+      "fr": "Le licenciement doit respecter les conditions de forme et de fond prévues par la loi ; à défaut, l'employeur peut être sanctionné.",
+      "ar": "يجب أن يحترم الفصل شروط الشكل والموضوع المنصوص عليها في القانون، وإلا جاز توقيع الجزاء على صاحب العمل."
+    },
+    "peine": {
+      "fr": "Indemnisation et mesures prévues par le régime applicable.",
+      "ar": "تعويضات وإجراءات وفقاً للنظام المعمول به."
+    },
+    "joRef": "JO n°66 du 22/12/2022",
+    "keywords": {
+      "fr": ["travail", "licenciement", "indemnisation", "employeur", "contrat"],
+      "ar": ["عمل", "فصل", "تعويض", "صاحب عمل", "عقد عمل"]
+    }
+  },
+  {
+    "slug": "travail-accident-du-travail",
+    "title": {
+      "fr": "Accident du travail — prise en charge",
+      "ar": "حادث عمل — التكفل"
+    },
+    "article": {
+      "fr": "L'accident survenu dans le cadre du travail ouvre droit à une prise en charge selon les règles prévues.",
+      "ar": "يترتب عن الحادث الواقع أثناء العمل حق في التكفل وفقاً للقواعد المقررة."
+    },
+    "peine": {
+      "fr": "Mesures de réparation et prise en charge (régime social).",
+      "ar": "إجراءات إصلاح/تعويض وتكفل (نظام اجتماعي)."
+    },
+    "joRef": "JO n°66 du 22/12/2022",
+    "keywords": {
+      "fr": ["accident du travail", "travail", "sécurité", "prise en charge", "victime"],
+      "ar": ["حادث عمل", "عمل", "سلامة", "تكفل", "ضحية"]
+    }
+  }
+]
+

@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: "Inter", system-ui, sans-serif;
+  --font-readex: "Readex Pro", system-ui, sans-serif;
+  --juris-dark: #0f172a;
+  --juris-card: #111c36;
+  --juris-border: #22314f;
+  --juris-accent: #38bdf8;
+  --juris-gold: #eab308;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-juris-dark text-zinc-100 antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-readex);
+}
+
+.command-palette-backdrop {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+*:focus-visible {
+  @apply outline-none ring-2 ring-cyan-400/40 ring-offset-2 ring-offset-juris-dark;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-juris-card;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-zinc-600 hover:bg-zinc-500;
+}
+

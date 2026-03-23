@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "route-vitesse-retrait-points-2010",
+    "title": {
+      "fr": "Vitesse & retrait de points (Sanction)",
+      "ar": "السرعة وسحب النقاط (عقوبة)"
+    },
+    "article": {
+      "fr": "Les dépassements des vitesses maximales autorisées sont sanctionnés, selon les modalités prévues par la réglementation.",
+      "ar": "يعاقب على تجاوز السرعات القصوى المسموح بها وفقاً للكيفية المنصوص عليها في التنظيم."
+    },
+    "peine": {
+      "fr": "Amende et/ou retrait de points selon le cas.",
+      "ar": "غرامة و/أو سحب نقاط حسب الحالة."
+    },
+    "joRef": "JO n°44 du 10/07/2010",
+    "keywords": {
+      "fr": ["vitesse", "permis", "points", "route", "amende", "pénal routier"],
+      "ar": ["سرعة", "رخصة", "نقاط", "طريق", "غرامة", "قانون المرور"]
+    }
+  },
+  {
+    "slug": "route-accident-cause-2010",
+    "title": {
+      "fr": "Accident — responsabilité selon les circonstances",
+      "ar": "حادث — المسؤولية حسب الظروف"
+    },
+    "article": {
+      "fr": "La responsabilité peut être engagée selon les fautes, la causalité et les éléments matériels établis.",
+      "ar": "قد تُثار المسؤولية بحسب الأخطاء والعلاقة السببية والعناصر المادية المثبتة."
+    },
+    "peine": {
+      "fr": "Sanction variable : civile et/ou pénale selon qualification.",
+      "ar": "عقوبة متغيرة: مدنية و/أو جنائية حسب التكييف."
+    },
+    "joRef": "JO n°44 du 10/07/2010",
+    "keywords": {
+      "fr": ["accident", "route", "responsabilité", "dommages", "victime"],
+      "ar": ["حادث", "طريق", "مسؤولية", "أضرار", "ضحية"]
+    }
+  }
+]
+
